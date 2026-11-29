@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Овощи оптом с доставкой по Мосеве и Московской области — картофель, лук, морковь, свёкла | ПЛАНЕТА</title>
-<meta name="description" content="ООО «Планета» — оптовые поставки овощей: картофель оптом, лук оптом, морковь оптом, свёкла оптом. Организуем доставку по всей Москве и Московской области. Получите оптовое предложение.">
+<title>Овощи оптом с доставкой по Москве и Московской области — картофель, лук, морковь, свёкла | ПЛАНЕТА</title>
+<meta name="description" content="ООО «Планета» — оптовые поставки овощей: картофель оптом, лук оптом, морковь оптом, свёкла оптом. Организуем доставку по Москве и Московской области. Получите оптовое предложение.">
 <meta name="keywords" content="овощи оптом, картофель оптом, лук оптом, морковь оптом, свёкла оптом, оптовые поставки овощей, доставка овощей по Москве и Московской области">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ПЛАНЕТА — свежие овощи оптом. Доставка по Москве и Московской области">
@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Планета","legalName":"ООО «Планета»","taxID":"9721032453","identifier":"5167746459689","address":{"@type":"PostalAddress","postalCode":"115088","addressLocality":"Москва","streetAddress":"ул. 2-я Машиностроения, д. 25, стр. 5"},"description":"Оптовые поставки овощей по Москве и Московской области: картофель, лук, морковь, свёкла","areaServed":"RU"}
+{"@context":"https://schema.org","@type":"Organization","name":"Планета","legalName":"ООО «Планета»","taxID":"9721032453","identifier":"5167746459689","address":{"@type":"PostalAddress","postalCode":"115088","addressLocality":"Москва","streetAddress":"ул. 2-я Машиностроения, д. 25, стр. 5"},"description":"Оптовые поставки овощей по Москве и Московской области: картофель, лук, морковь, свёкла","areaServed":[{"@type":"AdministrativeArea","name":"Москва"},{"@type":"AdministrativeArea","name":"Московская область"}]}
 </script>
 <style>
 :root{--g:#173D2B;--g2:#215238;--bg:#F5F1E8;--o:#E99B42;--o2:#d98a30;--w:#fff;--ink:#1d2a22;--mut:#5d6b62;--r:20px}
@@ -89,13 +89,16 @@ nav>a:hover,.dd>button:hover{opacity:1;color:var(--o)}
 .why-i h3{font-size:19px;margin-bottom:10px}.why-i p{color:rgba(255,255,255,.72);font-size:15px}
 
 /* map */
-.map-box{margin-top:40px;background:#fff;border-radius:32px;padding:32px;text-align:center}
+.map-box{margin-top:40px;background:#fff;border-radius:32px;padding:32px;text-align:center;overflow:hidden}
 .map-box svg{width:100%;max-height:520px}
-.map-box .ru-map-wrap{width:100%;max-width:100%;margin:0 auto}
-.map-box .ru-map{display:block;width:100%;height:auto;max-height:520px;overflow:visible;fill:#e5dfd0}
+.map-box .ru-map-wrap{width:100%;max-width:100%;margin:0 auto;overflow:hidden}
+.map-box .ru-map{display:block;width:100%;max-width:100%;height:auto;max-height:520px;overflow:hidden;fill:#e5dfd0}
 .map-box .ru-map path{fill:#e5dfd0;stroke:#fff;stroke-width:1.35;stroke-linejoin:round;vector-effect:non-scaling-stroke;cursor:help;transition:fill .18s ease,stroke .18s ease}
 .map-box .ru-map path:hover,.map-box .ru-map path:focus{fill:#E99B42;stroke:#173D2B;stroke-width:2;outline:none}
 .map-box .ru-map path:focus-visible{fill:#E99B42;stroke:#173D2B;stroke-width:2}
+.map-box .ru-map path{fill:#e5dfd0;pointer-events:none;cursor:default}
+.map-box .ru-map #RU-MOS,.map-box .ru-map #RU-MOW{pointer-events:auto;fill:#173D2B;cursor:help}
+.map-box .ru-map #RU-MOS:hover,.map-box .ru-map #RU-MOW:hover,.map-box .ru-map #RU-MOS:focus,.map-box .ru-map #RU-MOW:focus{fill:#E99B42;stroke:#173D2B;stroke-width:2}
 
 .map-box p{margin-top:18px;font-size:18px;color:var(--mut);max-width:640px;margin-inline:auto}
 .pulse{animation:pl 2.6s ease-out infinite;transform-origin:center;transform-box:fill-box}
@@ -163,6 +166,13 @@ footer li a:hover{color:var(--g);text-decoration:underline}
 }
 @media(max-width:520px){.why-g,.steps{grid-template-columns:1fr}.step::before{display:none}.ft{grid-template-columns:1fr}.btns .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+.card .pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.card:hover .pic img{transform:scale(1.06)}
+.hero-img{width:100%;border-radius:28px;box-shadow:0 40px 60px rgba(0,0,0,.35);aspect-ratio:4/3;object-fit:cover;display:block}
+.map-tip{position:fixed;left:0;top:0;pointer-events:none;background:#173D2B;color:#fff;padding:7px 13px;border-radius:10px;font:600 14px Manrope,sans-serif;opacity:0;transition:opacity .15s;z-index:60;white-space:nowrap}
+#RU-MOW,#RU-MOS{fill:#173D2B}
+#RU-MOW:hover,#RU-MOS:hover{fill:#E99B42}
 </style>
 </head>
 <body>
@@ -195,7 +205,7 @@ footer li a:hover{color:var(--g);text-decoration:underline}
  <div class="wrap">
   <div>
    <h1>Свежие овощи оптом. Доставка по Москве и Московской области</h1>
-   <p class="lead">Картофель, лук, морковь и свёкла напрямую для вашего бизнеса. Организуем доставку отгрузок по всей территории РФ.</p>
+   <p class="lead">Картофель, лук, морковь и свёкла напрямую для вашего бизнеса. Организуем доставку по Москве и Московской области.</p>
    <div class="btns">
     <a href="#order" class="btn btn-o">Получить оптовое предложение</a>
     <a href="#catalog" class="btn btn-l">Посмотреть продукцию</a>
@@ -203,31 +213,7 @@ footer li a:hover{color:var(--g);text-decoration:underline}
    <div class="checks"><span>Оптовые поставки</span><span>Собственная организация доставки</span><span>Работаем по Москве и Московской области</span></div>
   </div>
   <div>
-   <!-- ЗАМЕНИТЕ на фото: <img src="img/hero.jpg" alt="Свежие овощи в деревянных ящиках"> -->
-   <svg class="crate" viewBox="0 0 520 440" role="img" aria-label="Деревянный ящик со свежими овощами">
-    <defs>
-     <linearGradient id="wd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9955a"/><stop offset="1" stop-color="#a87340"/></linearGradient>
-     <radialGradient id="pt" cx=".35" cy=".3"><stop offset="0" stop-color="#e6c98a"/><stop offset="1" stop-color="#b98c4a"/></radialGradient>
-     <radialGradient id="on" cx=".35" cy=".3"><stop offset="0" stop-color="#f0b45e"/><stop offset="1" stop-color="#b8701f"/></radialGradient>
-     <radialGradient id="bt" cx=".35" cy=".3"><stop offset="0" stop-color="#a3305a"/><stop offset="1" stop-color="#5c1233"/></radialGradient>
-     <linearGradient id="cr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f5a04a"/><stop offset="1" stop-color="#d96a14"/></linearGradient>
-    </defs>
-    <ellipse cx="260" cy="415" rx="220" ry="14" fill="#000" opacity=".25"/>
-    <g id="veg">
-     <ellipse cx="130" cy="190" rx="52" ry="40" fill="url(#pt)" transform="rotate(-18 130 190)"/>
-     <ellipse cx="200" cy="170" rx="48" ry="38" fill="url(#pt)" transform="rotate(12 200 170)"/>
-     <circle cx="290" cy="165" r="44" fill="url(#on)"/><path d="M290 121c-4-14 2-24 8-30" stroke="#8a5a1a" stroke-width="5" fill="none" stroke-linecap="round"/>
-     <circle cx="370" cy="185" r="42" fill="url(#bt)"/><path d="M370 143c-6-18 4-30 14-34M370 143c8-16 22-22 30-20" stroke="#3f7a3c" stroke-width="6" fill="none" stroke-linecap="round"/>
-     <path d="M150 230l56-110c6-10 18-6 16 6l-26 112z" fill="url(#cr)"/><path d="M215 115l-14-34M215 115l6-38M215 115l22-30" stroke="#4d8f3f" stroke-width="6" stroke-linecap="round"/>
-     <path d="M310 230l36-100c4-10 17-7 15 5l-14 100z" fill="url(#cr)"/><path d="M350 126l-6-34M350 126l16-30" stroke="#4d8f3f" stroke-width="6" stroke-linecap="round"/>
-     <ellipse cx="250" cy="215" rx="46" ry="34" fill="url(#pt)" transform="rotate(-8 250 215)"/>
-    </g>
-    <rect x="40" y="215" width="440" height="190" rx="14" fill="url(#wd)"/>
-    <g fill="#8c5c2e" opacity=".55"><rect x="40" y="262" width="440" height="5"/><rect x="40" y="318" width="440" height="5"/><rect x="40" y="368" width="440" height="5"/></g>
-    <rect x="40" y="215" width="34" height="190" fill="#8c5c2e" opacity=".5"/><rect x="446" y="215" width="34" height="190" fill="#8c5c2e" opacity=".5"/>
-    <text x="260" y="330" text-anchor="middle" font-family="Unbounded,sans-serif" font-size="34" font-weight="600" fill="#173D2B" opacity=".8" letter-spacing="4">ПЛАНЕТА</text>
-   </svg>
-   <p class="ph-note">Иллюстрация. Здесь будет фото овощей в ящиках</p>
+    <img src="img/sklad.png" alt="Овощи в деревянных ящиках — оптовые поставки" class="hero-img" fetchpriority="high">
   </div>
  </div>
 </section>
@@ -240,26 +226,25 @@ footer li a:hover{color:var(--g);text-decoration:underline}
   <div class="grid4">
    <article class="card rv">
     <div class="pic" style="background:linear-gradient(135deg,#efe1c3,#e2cb9b)">
-     <!-- ЗАМЕНИТЕ на фото картофеля -->
-     <svg viewBox="0 0 300 180"><ellipse cx="90" cy="100" rx="62" ry="46" fill="url(#pt)" transform="rotate(-14 90 100)"/><ellipse cx="190" cy="90" rx="58" ry="44" fill="url(#pt)" transform="rotate(10 190 90)"/><ellipse cx="150" cy="140" rx="60" ry="38" fill="url(#pt)"/><g fill="#8a6430" opacity=".5"><circle cx="75" cy="95" r="3"/><circle cx="105" cy="112" r="3"/><circle cx="185" cy="82" r="3"/><circle cx="205" cy="102" r="3"/><circle cx="140" cy="138" r="3"/></g></svg>
+     <img src="img/kartofel.png" alt="Картофель оптом">
     </div>
     <div class="body"><h3>Картофель</h3><p>Оптовые поставки картофеля для бизнеса.</p><a href="#order" class="btn btn-o" data-veg="Картофель">Запросить цену</a></div>
    </article>
    <article class="card rv">
     <div class="pic" style="background:linear-gradient(135deg,#f6e2c0,#eec27f)">
-     <svg viewBox="0 0 300 180"><circle cx="100" cy="105" r="52" fill="url(#on)"/><path d="M100 53c-4-16 2-28 10-34" stroke="#8a5a1a" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="200" cy="100" r="48" fill="url(#on)"/><path d="M200 52c-2-14 4-24 12-30" stroke="#8a5a1a" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M100 60q-18 45 0 90M100 60q18 45 0 90M200 56q-16 42 0 88M200 56q16 42 0 88" stroke="#8a4f12" stroke-width="2" fill="none" opacity=".35"/></svg>
+        <img src="img/luk.png" alt="Лук оптом">
     </div>
     <div class="body"><h3>Лук</h3><p>Репчатый лук для магазинов и торговых баз.</p><a href="#order" class="btn btn-o" data-veg="Репчатый лук">Запросить цену</a></div>
    </article>
    <article class="card rv">
     <div class="pic" style="background:linear-gradient(135deg,#f8e3cf,#f2bf8f)">
-     <svg viewBox="0 0 300 180"><path d="M40 150l110-70c10-6 20 6 12 14L60 168z" fill="url(#cr)"/><path d="M110 168l110-70c10-6 20 6 12 14L130 186z" fill="url(#cr)" transform="translate(0 -30)"/><path d="M160 80l30-40M160 80l8-46M160 80l-10-34" stroke="#4d8f3f" stroke-width="7" stroke-linecap="round"/><path d="M238 70l28-34M238 70l-4-40" stroke="#4d8f3f" stroke-width="7" stroke-linecap="round"/></svg>
+        <img src="img/morkov.png" alt="Морковь оптом">
     </div>
     <div class="body"><h3>Морковь</h3><p>Свежая морковь оптом.</p><a href="#order" class="btn btn-o" data-veg="Морковь">Запросить цену</a></div>
    </article>
    <article class="card rv">
     <div class="pic" style="background:linear-gradient(135deg,#f0dfe0,#d9aab4)">
-     <svg viewBox="0 0 300 180"><circle cx="100" cy="115" r="46" fill="url(#bt)"/><path d="M100 70c-8-18 2-34 14-40M100 70c10-16 26-22 34-20" stroke="#3f7a3c" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="205" cy="108" r="50" fill="url(#bt)"/><path d="M205 58c-8-20 2-36 16-42M205 58c10-16 28-20 36-16" stroke="#3f7a3c" stroke-width="7" fill="none" stroke-linecap="round"/></svg>
+        <img src="img/svekla.png" alt="Свёкла в ящиках">
     </div>
     <div class="body"><h3>Свёкла</h3><p>Поставки свёклы крупными партиями.</p><a href="#order" class="btn btn-o" data-veg="Свёкла">Запросить цену</a></div>
    </article>
@@ -272,7 +257,7 @@ footer li a:hover{color:var(--g);text-decoration:underline}
   <div class="rv"><h2>Почему выбирают «Планету»</h2><p class="lead">Серьёзный поставщик для регулярных закупок вашего бизнеса.</p></div>
   <div class="why-g">
    <div class="why-i rv"><svg viewBox="0 0 48 48"><path d="M6 18l18-10 18 10v16L24 44 6 34z"/><path d="M6 18l18 10 18-10M24 28v16"/></svg><h3>Оптовые объёмы</h3><p>Работаем с крупными и регулярными заказами.</p></div>
-   <div class="why-i rv"><svg viewBox="0 0 48 48"><path d="M3 12h26v22H3zM29 20h9l7 7v7H29z"/><circle cx="12" cy="36" r="4"/><circle cx="36" cy="36" r="4"/></svg><h3>Доставка по РФ</h3><p>Самостоятельно организуем доставку продукции.</p></div>
+   <div class="why-i rv"><svg viewBox="0 0 48 48"><path d="M3 12h26v22H3zM29 20h9l7 7v7H29z"/><circle cx="12" cy="36" r="4"/><circle cx="36" cy="36" r="4"/></svg><h3>Доставка по Москве и области</h3><p>Самостоятельно организуем доставку продукции.</p></div>
    <div class="why-i rv"><svg viewBox="0 0 48 48"><rect x="5" y="5" width="16" height="16" rx="4"/><rect x="27" y="5" width="16" height="16" rx="4"/><rect x="5" y="27" width="16" height="16" rx="4"/><rect x="27" y="27" width="16" height="16" rx="4"/></svg><h3>Ассортимент</h3><p>Основные востребованные овощи в одном месте.</p></div>
    <div class="why-i rv"><svg viewBox="0 0 48 48"><path d="M4 26l10-10 9 5 8-8 13 13"/><path d="M14 36l6 6 8-8M4 26l12 14M44 26L32 38"/></svg><h3>Сотрудничество</h3><p>Ориентируемся на долгосрочные отношения с клиентами.</p></div>
   </div>
@@ -281,7 +266,7 @@ footer li a:hover{color:var(--g);text-decoration:underline}
 
 <section id="geo">
  <div class="wrap">
-  <div class="rv" style="text-align:center"><h2>Доставляем овощи по всей Москве и Московской области</h2></div>
+  <div class="rv" style="text-align:center"><h2>География доставки: Москва и Московская область</h2></div>
   <div class="map-box rv">
    <div class="ru-map-wrap">
 <!-- Created for MapSVG plugin: http://mapsvg.com -->
@@ -298,7 +283,7 @@ footer li a:hover{color:var(--g);text-decoration:underline}
    viewBox="0 0 1224.449 760.6203"
    preserveAspectRatio="xMidYMid meet"
    role="img"
-   aria-label="Карта регионов России">
+   aria-label="Карта регионов России с выделенной зоной доставки по Москве и Московской области">
 
   <path tabindex="0"
      d="m 144.77011,730.77082 1.01,1.4 1.07,-0.59 -0.04,-1.25 -0.44,0.01 -0.34,-0.63 -0.5,0.02 -0.37,-0.38 0.26,-0.8 -0.4,-1.32 0.57,-0.54 -0.02,-0.74 0.94,-0.62 -0.67,-0.48 0.37,-0.39 -0.16,-0.56 -0.62,-0.21 0.23,-0.57 -1.21,-0.08 -0.65,-0.57 -0.64,1.99 -1.16,0.37 -1.89,-0.39 -1.11,0.12 -1.37,-0.57 -0.66,-0.7 -0.84,-0.14 -0.22,-0.44 0.44,-0.57 0.49,0.43 0.8,-0.14 1.03,0.64 1.65,-0.1 2.02,-0.91 1.08,-0.86 1.18,0.2 0.66,0.61 1.11,0.4 0.81,-0.4 1.14,0.07 1.44,1.2 2.25,5.05 -0.65,0.25 -0.92,-2.54 -0.49,-0.46 -0.7,0.07 -0.53,1.54 1.03,2.29 -0.6,1.71 0.47,1.84 -0.38,1.26 -1,0.85 -2.52,-1.55 -1.48,0.1 -0.6,-0.52 0.67,-0.31 -0.17,-0.54 0.54,-0.24 -0.58,-1.01 0,0 z"
@@ -306,7 +291,7 @@ footer li a:hover{color:var(--g);text-decoration:underline}
      id="RU-AD" />
   <path tabindex="0"
      d="m 469.45011,618.60082 0.4,-0.15 0.35,0.27 1.43,2.45 0.91,-0.17 1.76,0.97 0.35,0.78 0.65,0.27 0.09,0.36 1.4,0.67 0.55,1.71 0.61,0.3 0.61,1.93 0.7,0.57 0.43,1.07 2.8,0.35 -0.01,0.97 -0.4,0.92 -1.41,0.67 -0.16,0.38 0.5,0.75 2.22,1.85 0.14,1.27 -0.57,0.57 -0.02,0.8 0.32,1.09 0.67,-0.05 0.23,0.33 0.01,0.83 0,0 -0.82,-0.57 -0.66,0.11 -1.9,1.44 0.34,0.94 -0.25,1.52 0.38,0.3 0.07,1.74 -2.05,0.04 -0.58,1.1 -2.22,-0.49 -1.71,0.3 0.33,1.86 -0.71,0.35 -0.24,1.07 -1.84,1.49 0.16,0.71 -1.81,0.75 -1.47,0.16 -0.93,0.64 -1.15,0.09 -2.08,1.61 -1.81,0.25 -0.39,1.78 -0.35,-0.38 -0.83,0.36 0.12,0.7 0.8,-0.09 0.67,0.67 2.17,0.4 -0.19,0.92 0.94,0.56 -0.76,0.6 0.08,0.53 -0.52,0.35 -0.36,-0.16 -2.41,0.81 0,0 -0.65,-0.91 -0.12,-0.7 -1.08,-1.16 -2.94,-1.23 -1.06,-0.11 -0.32,0.25 -0.7,-0.55 -0.13,0.53 -0.82,0.83 -1.73,-0.3 -0.19,1.2 -1.17,0.82 -1.92,-0.23 -0.86,0.42 -1.11,-0.69 -0.89,-0.13 -0.49,0.1 -0.22,0.46 -2.24,0.12 0.19,-0.81 -0.46,-0.77 -0.16,-1.08 -2.36,0.42 0.59,-2.32 -0.14,-0.66 -0.53,0.35 -1.05,-0.76 -1.59,-0.59 -0.43,1.16 -1.3,0.01 0.2,2.64 -1.93,0.77 -0.05,0.84 -0.73,0 -0.09,0.85 -6.58,-13.66 -5.14,-9.41 -4.11,-6.58 0,0 0.32,-0.78 0.3,0.12 0.15,-0.32 -0.13,-0.55 0.73,-0.19 -0.74,-0.44 -0.02,-0.86 1.03,-0.06 0.52,-0.57 0.04,0.89 0.81,0.64 2.15,-0.54 0.35,-1.26 0.38,-0.28 1.68,-0.33 0.5,0.3 0.23,-0.45 0.43,0.31 0.67,-0.1 0.59,-0.48 0.73,0.41 0.69,-0.29 0.85,-0.61 0.14,-0.59 1.58,-0.5 0.18,-0.75 1.58,-0.97 -0.2,-0.5 0.44,-0.33 0.33,-0.14 0.29,0.54 0.42,-0.13 1.19,-0.96 0.85,-0.09 -0.15,-0.56 0.5,-0.48 1.73,-0.52 -0.27,-0.83 0.54,-0.58 0.4,0.04 0.26,1.13 0.93,0.92 0.23,0.96 0.71,-0.11 0.5,0.5 1.2,-0.04 0.83,0.84 0.03,1.13 1.88,0.05 -0.07,0.64 -0.74,0.48 0.49,1.27 2.51,0.54 0.38,0.2 -0.22,0.61 1.41,1.03 0.71,0.15 0.75,-0.27 -0.22,-0.29 0.9,-0.89 -0.14,-0.48 0.63,-0.86 -0.13,-0.68 2.64,-2.59 0.62,-0.33 0.94,0.1 0.28,0.88 0.57,0.23 0.66,-0.73 -0.1,-1.04 2.28,-0.35 1.08,0.19 2.05,-1.06 0.99,0.27 0.3,0.37 1.41,-1.78 2.07,-1 1.26,-0.25 z"
-     title="Республика Алтай"
+     title="Алтайский край"
      id="RU-ALT" />
   <path tabindex="0"
      d="m 718.24011,586.89082 2.25,-0.21 2.07,-1.39 2.08,-0.38 0.43,0.21 1.47,-0.16 3.93,0.76 0.39,0.4 0.26,1.15 0.44,0.25 0.04,1.12 1.68,0.33 0.79,-0.31 1.35,0.09 3.58,3.35 0.67,0.05 0.57,-0.36 0.4,-0.98 1.4,1.5 1.36,0.63 1.19,0.34 2.93,-0.11 0.93,0.59 1.99,3.28 1.1,0.72 0.33,1.49 0.52,0.37 1.3,-0.06 0.05,0.37 1.83,0.62 1.03,-0.5 1.89,0.13 1.53,1.39 1.18,-0.33 1.55,0.52 0.5,0.33 0.13,1.33 0.63,0.15 0.82,-0.14 1.35,0.31 1.35,-0.91 0.24,0.39 1.42,0.33 0.5,-0.88 0.84,-0.29 1.82,0.05 0.64,1.28 1.3,-0.3 0.62,-1.14 0.59,-0.09 0.69,0.72 0.75,-0.33 0.81,0.18 0.43,-0.36 0.72,0.18 1.62,1 0.49,0.66 0.98,0.03 0.86,0.63 0.69,-0.21 0.7,0.28 1.12,-1.01 -0.77,-1.25 0.86,-0.45 0.61,0.07 0.43,-0.42 0.66,0.15 0.51,-0.39 0.76,0.16 0.45,-0.27 1.34,0.36 0.42,-0.31 0.47,0.08 0.48,0.63 0.7,-0.3 0.85,0.27 0.57,-0.54 3,-0.23 1.88,0.91 0,0 0,0 0,0 0.87,0.4 1.15,0.03 3.53,-0.58 0.13,0.49 2.59,-0.32 1.5,-0.68 1.16,0.18 0.56,1.26 0.64,0.47 -0.3,0.77 0.28,0.45 1.81,1.05 -0.23,0.4 -1.23,0.16 -0.91,1.72 -1.4,0.36 -0.02,1.12 -0.35,0.55 -1.89,0.48 -0.81,1.51 -0.72,0.19 -0.43,0.71 -1.35,0.5 -0.18,0.51 -1.29,0.21 -0.3,0.73 -0.98,0.51 -0.01,1.11 -0.86,2.68 -0.39,0.2 -0.85,-0.23 -1.49,0.71 -0.52,0.88 -0.76,0.46 -0.42,2.01 -0.89,1.01 0.72,0.39 1.05,-0.13 0.54,0.64 0.83,0.05 0.73,0.81 0.99,-0.49 1.13,0.56 0.87,-0.18 0.69,0.52 0.5,2.52 -0.23,0.56 0.77,1.65 -0.95,1.62 0.49,0.18 1.49,-0.62 1.02,0.1 0.16,0.36 -0.41,0.4 0.33,0.64 0.67,0.2 0.69,-0.34 0.14,-0.64 1.73,-0.46 0.72,0.29 2.04,-0.2 0.68,0.24 0.62,-0.21 0.38,-0.72 0.59,-0.22 0.37,0.29 0.52,-0.39 -0.11,-1.09 1.32,-0.86 0.93,-0.01 0.4,-0.7 0.7,0.16 0.55,0.78 0.99,-0.16 0.6,0.56 0.63,-0.07 1.93,-1.13 1.1,0.02 0.6,-0.75 2.92,2.29 -0.19,0.39 -1.02,-0.04 -0.17,0.32 0.65,0.49 0.37,0.84 -0.37,0.8 0.17,0.84 -1.69,2.47 0.35,1.34 -0.2,0.81 0.45,0.21 0.16,0.6 -0.92,1.13 0.32,0.48 -0.2,0.85 -3.71,-0.51 -0.58,-0.46 -0.85,-0.09 -4.22,-1.81 -0.48,0.66 0.57,1.33 -0.48,0.52 0.14,0.62 1.09,1.27 -0.12,0.65 -1.36,0.95 -2.41,-0.15 -0.73,0.4 -2.43,2.25 -0.19,1.16 -0.46,0.52 -2.74,0.98 -0.49,-0.11 -1.22,0.63 -1.53,-0.1 -0.35,1.24 0.63,1.58 -0.21,0.77 -0.94,-0.04 -0.71,1.22 -1.1,0.34 -0.95,2.48 -1.27,0.7 0.43,1.05 -1.09,1.89 0.05,0.52 0.31,0.25 0.85,-0.61 0.47,-0.01 0.6,0.94 0.03,0.62 -0.7,0.82 -0.08,0.52 0.47,0.33 0.52,-0.32 0.65,0.11 0.49,0.4 0.45,-0.24 0.18,1.06 0.79,0.25 0.59,1.18 -0.66,0.95 0.52,0.38 0.01,0.94 0.42,0.6 -0.27,0.94 0.2,0.31 -0.92,1.27 0.75,1.3 0.01,1.95 -0.42,1.36 -0.45,0.14 0,0 -1.19,-0.08 -0.53,0.29 -1.02,1.55 -0.33,1.07 -1.23,0.18 -1.28,0.77 -0.3,0.49 0,0 -0.37,0.1 -0.66,-0.53 -1.44,0.38 -2.16,-1.86 -0.07,-0.65 -0.5,-0.25 0.02,-0.52 -0.73,-0.33 -0.21,-0.88 -1.17,-0.14 -0.22,-1.33 -0.35,-0.22 -0.63,0.01 -0.31,0.88 -0.96,-0.53 -0.87,0.51 -0.65,-1.07 -1.75,-0.31 0.18,-1.18 -0.34,-0.06 -0.14,0.3 -1.24,-0.42 -1.1,0.16 -0.94,0.97 -0.15,-0.26 -1.18,-0.21 -0.82,-0.8 -0.33,0.41 -0.65,-0.1 -0.85,-0.85 -0.33,-1.26 -0.64,-0.15 -0.33,-0.49 0.16,-1.01 -0.36,-1.02 0.72,-1.55 0.05,-0.77 -1.41,-0.61 -0.46,-0.53 0.17,-1.09 -0.5,-0.59 0.51,-1.19 -0.56,-1.17 0.1,-0.68 -0.44,-0.34 -0.87,-1.77 -1.36,-1.41 -0.17,-1.49 0.54,-1.5 -0.72,0.11 0.21,0.76 -0.44,-0.14 -0.16,-0.76 0.69,-0.24 0.01,-0.49 -0.91,-0.48 0.31,-1.13 -1.13,-0.79 0.43,-0.43 -0.08,-0.93 -0.48,-0.16 -1.4,-2.5 -0.12,-0.92 0.51,-0.13 0.29,-1.02 -1.85,-1 1.01,-0.91 -0.8,-0.26 0.11,-1.04 -0.61,-0.86 -0.5,0.04 0.04,-0.82 -0.89,-0.76 -0.46,0.22 -0.23,-0.31 -0.02,-0.58 0.64,-0.23 -0.13,-0.74 0.51,-0.29 -0.46,-0.39 -0.58,0.42 -0.97,-1.59 -1.15,0.46 -0.11,-0.62 0.47,-0.3 0.11,-0.54 -0.9,-1.07 -0.24,-0.13 -0.51,0.4 -0.32,-0.65 -2.44,-1.15 -1.47,0.29 -0.31,0.94 -0.3,-0.45 -0.79,-0.2 -0.13,-0.48 -1.96,-0.33 -1.33,-1.78 -0.94,0.26 -1.85,-1.7 -1.28,-0.04 -0.66,-0.7 -0.38,0.63 0.02,-0.59 -0.34,-0.08 -0.1,0.66 -0.23,-0.42 -1.42,-0.35 -0.77,0.68 -0.71,-0.1 -1.47,0.7 -3.01,0.14 -0.69,-0.68 -0.56,0.41 -0.72,-0.04 -0.62,0.56 0,0 -0.34,-1.35 -0.38,-0.24 -0.05,-3.22 -1.06,-1.87 -0.31,-0.17 -0.19,0.4 -0.73,-1.09 0.07,-0.96 0.69,-0.93 -0.52,-2.13 0.3,-0.56 0.65,-0.42 0.26,0.64 0.48,0.01 1.32,-0.63 0.1,-0.48 -0.78,-0.43 -0.39,-0.64 -0.48,-1.15 0.24,-0.97 -0.23,-0.54 -0.85,0.18 -0.46,0.48 -0.07,-0.56 0.28,-1.12 1.74,-1.85 0,-1.54 0.64,-0.62 -0.92,-0.22 0.52,-2.25 -0.15,-0.97 -0.43,-0.93 -1.11,-0.89 -0.5,0.04 -0.38,1.16 -0.55,0.41 -1.29,-0.29 -0.44,-0.61 0.24,-0.65 -0.51,-1.74 0.21,-1.06 -0.39,-0.5 0.02,-1.47 -0.33,-0.47 -2.67,-0.08 -0.45,0.56 -0.57,0.02 -0.55,0.62 -0.66,-0.01 -0.56,0.45 -0.63,0.09 -0.49,-0.53 -1.28,0.52 -0.25,-0.25 -0.11,-3.15 0.87,-0.85 2.01,-0.31 0.22,-0.38 -0.97,-0.51 0.01,-0.69 -0.72,-0.27 0.18,-0.87 -2.41,-0.5 -0.12,-0.57 -1.12,-0.86 0.07,-0.58 0.41,-0.29 -0.13,-0.33 -1.34,-0.72 -0.08,-0.42 1.21,-1.18 z"
@@ -358,7 +343,7 @@ footer li a:hover{color:var(--g);text-decoration:underline}
      id="RU-DA" />
   <path tabindex="0"
      d="m 484.01011,640.36082 0.34,0.33 0.95,-0.22 0.29,0.49 -0.12,0.45 2.26,0.92 0.48,-0.05 1.09,-1.28 0.46,-0.04 1.78,1.59 0.84,-0.3 0.83,0.23 0.33,0.92 -0.16,1.81 0,0 -1.06,1.33 -1.59,0.39 -0.98,2.63 0.67,0.68 0.63,-0.22 0.11,0.55 -0.78,1.32 -0.71,0.23 -0.02,0.59 0.24,0.51 0.95,0.27 0.74,0.86 1.16,0.45 -0.02,0.3 0.54,0.4 1.36,-0.5 0.54,-0.8 0.14,-1.17 0.37,-0.47 0.33,0.09 0,0 1.47,1.71 -0.41,1.21 0.78,1.66 -0.06,0.95 1.09,0.87 0.09,0.73 0.65,0.63 0.53,-0.04 0.44,0.89 0.82,0.71 0.13,0.86 2.03,1.63 0.17,0.48 -0.5,0.96 -0.62,0.27 -0.85,-0.26 -0.36,-0.87 -0.4,-0.1 0.3,1.14 -0.9,0.53 -0.54,0.83 0.04,0.42 1.13,0.23 0.67,0.93 0.16,1.65 0,0 0.25,1.42 0.7,0.27 -0.4,0.94 -1.7,0.56 -0.49,0.71 -0.98,-0.65 -0.36,0.61 0.22,0.57 -1.64,0.76 -0.44,-0.87 -0.28,0.01 -0.32,0.43 0.12,0.73 -1.32,-0.27 -0.34,-0.58 -0.58,0.5 -1.52,-0.29 -0.83,0.2 -0.91,1.27 0.72,0.82 -0.34,0.5 -0.68,-0.13 -0.5,0.95 -2.03,0.11 -0.95,0.46 -0.41,-0.16 -0.06,0.4 -1.02,0.21 -0.35,-0.15 -0.32,-1.28 -0.69,-0.38 -0.97,-0.06 -0.26,-0.45 -0.42,-0.06 -0.24,-1.21 -0.68,-0.39 -0.08,-1.04 -1.21,-0.42 -0.09,-0.66 1.16,-0.77 0.15,-1.02 -1.36,0 -0.04,0.53 -1.3,1.29 -1.35,0.62 -0.5,1.34 -0.46,-0.61 -1.22,0.21 -0.11,-0.63 -1.76,-0.02 -0.88,-0.52 -0.94,0.44 -1.02,-0.29 -0.57,-0.58 0.05,-0.83 -0.72,-1.74 -0.89,-0.51 0.05,-0.83 0.33,-0.08 -0.14,-0.46 -3.85,-2.3 -1.1,0.28 -0.64,-0.87 -0.01,-2.39 -1.31,-1.49 0,0 2.41,-0.81 0.36,0.16 0.52,-0.35 -0.08,-0.53 0.76,-0.6 -0.94,-0.56 0.19,-0.92 -2.17,-0.4 -0.67,-0.67 -0.8,0.09 -0.12,-0.7 0.83,-0.36 0.35,0.38 0.39,-1.78 1.81,-0.25 2.08,-1.61 1.15,-0.09 0.93,-0.64 1.47,-0.16 1.81,-0.75 -0.16,-0.71 1.84,-1.49 0.24,-1.07 0.71,-0.35 -0.33,-1.86 1.71,-0.3 2.22,0.49 0.58,-1.1 2.05,-0.04 -0.07,-1.74 -0.38,-0.3 0.25,-1.52 -0.34,-0.94 1.9,-1.44 0.66,-0.11 z"
-     title="Республика Алтай"
+     title="Алтайский край"
      id="RU-AL" />
   <path tabindex="0"
      d="m 179.70011,745.37082 0.27,-1.06 0.26,0.5 0.72,0.16 0.93,-0.94 -0.37,-1.55 -1.28,-1.32 -0.77,-0.03 0.13,-1.61 -0.56,-0.51 0.1,-1.27 0.81,-0.11 0.18,0.54 0.4,0.07 0.27,-0.97 0.71,0.38 0,0 2.08,0.97 -0.14,0.89 0.8,0.38 -0.06,1.18 -0.96,1.81 0.29,1.1 -0.44,0.63 0.09,0.63 -0.51,0.64 0,0 -1.51,-0.5 -0.79,1.18 z"
@@ -737,6 +722,41 @@ f.addEventListener("submit",async e=>{
  }catch(_){btn.disabled=false;btn.textContent="Отправить заявку";toast("Не удалось отправить. Попробуйте ещё раз или напишите в мессенджер")}
 });
 f.addEventListener("input",e=>{e.target.classList.remove("err");const c=e.target.closest(".chk");if(c)c.classList.remove("err")});
+
+// карта: подписи регионов при наведении / касании
+(()=>{
+ const map=document.querySelector(".ru-map");if(!map)return;
+ const region=document.getElementById("RU-MOS");
+ const moscow=document.getElementById("RU-MOW");
+ if(region&&moscow){
+  const a=region.getBBox(),b=moscow.getBBox();
+  const left=Math.min(a.x,b.x),top=Math.min(a.y,b.y);
+  let width=Math.max(a.x+a.width,b.x+b.width)-left;
+  let height=Math.max(a.y+a.height,b.y+b.height)-top;
+  const cx=left+width/2,cy=top+height/2;
+  width*=1.45;height*=1.45;
+  const aspect=1224.449/760.6203;
+  if(width/height<aspect)width=height*aspect;else height=width/aspect;
+  map.setAttribute("viewBox",`${cx-width/2} ${cy-height/2} ${width} ${height}`);
+  map.appendChild(moscow);
+ }
+ const fix={"RU-ALT":"Алтайский край"};
+ map.querySelectorAll("path").forEach(p=>{
+  const n=(fix[p.id]||p.getAttribute("title")||p.id).replace(/['’]+$/,"").trim();
+  p.dataset.name=n;p.setAttribute("aria-label",n);p.removeAttribute("title");
+ });
+ const tip=document.createElement("div");tip.className="map-tip";document.body.appendChild(tip);
+ const show=(x,y,p)=>{tip.textContent=p.dataset.name;const w=tip.offsetWidth;
+  tip.style.transform="translate("+Math.min(Math.max(x-w/2,8),innerWidth-w-8)+"px,"+(y-46<8?y+20:y-46)+"px)";tip.style.opacity=1};
+ const hide=()=>{tip.style.opacity=0};
+ const on=e=>{const p=e.target.closest("path");p?show(e.clientX,e.clientY,p):hide()};
+ map.addEventListener("pointermove",on);map.addEventListener("pointerdown",on);
+ map.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse")hide()});
+ map.addEventListener("focusin",e=>{const p=e.target.closest("path");if(p){const r=p.getBoundingClientRect();show(r.left+r.width/2,r.top,p)}});
+ map.addEventListener("focusout",hide);
+ document.addEventListener("pointerdown",e=>{if(!e.target.closest(".ru-map"))hide()});
+ addEventListener("scroll",hide,{passive:true});
+})();
 
 // reveal
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});
